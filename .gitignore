@@ -1,0 +1,44 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Jupyter runtime and metadata
+.jupyter/
+.jupyter_cache/
+.jupyter_lab_config.py
+.jupyter_server_config.py
+
+# JupyterLab workspace files
+lab/workspaces/
+
+# Autosave files
+*.autosave
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+env/
+.venv/
+
+# OS junk files
+.DS_Store
+
+# Notebook metadata backups
+*.bak
+*.backup
+
+# Large hidden ipynb metadata (e.g. VSCode)
+*.ipynb~*
+
+# Temporary files created by Jupyter extensions
+.ipynb_checkpoints/
+.jupyter_cache/
+.jupyter_staging/
+
+# Data/cache directories commonly stored near notebooks
+data/
+cache/
+tmp/
